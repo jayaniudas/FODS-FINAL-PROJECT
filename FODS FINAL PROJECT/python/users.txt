@@ -1,0 +1,7 @@
+A001,Admin,admin
+S001,John,student
+A790,Jayani Udas,student
+A567,Aarya,student
+A234,Drishti,student
+A345,Dristy,student
+A789,Riya,student
